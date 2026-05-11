@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Bài test tính cách MBTI miễn phí dựa trên phương pháp luận khoa học của Open Extended Jungian Type Scales (OEJTS). Khám phá 1 trong 16 loại tính cách, ngành nghề phù hợp và lời khuyên cân bằng cuộc sống." />
+  <meta name="theme-color" content="#F5F1E8" />
+  <title>MBTI · Bài Trắc Nghiệm Tính Cách</title>
+
+  <!-- Typography: Fraunces (display serif) + Geist (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&family=Geist:wght@300..700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle paper texture overlay -->
+  <div class="paper-texture" aria-hidden="true"></div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" id="brand-link">
+        <span class="brand-mark">M·B·T·I</span>
+        <span class="brand-sub">Bản Đồ Tính Cách</span>
+      </a>
+      <nav class="site-nav">
+        <a href="#about" class="nav-link">Về bài test</a>
+        <a href="#how" class="nav-link">Cơ chế</a>
+        <a href="#sources" class="nav-link">Nguồn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================= -->
+    <!-- ============ LANDING PAGE ============== -->
+    <!-- ========================================= -->
+    <section id="landing" class="page page-landing active">
+      <div class="hero">
+        <div class="container hero-inner">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            Số 01 · Mùa Khám Phá Bản Thân
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line">Mười sáu cách</span>
+            <span class="line italic">khác nhau</span>
+            <span class="line">để là chính mình.</span>
+          </h1>
+
+          <p class="hero-lede">
+            Một bài trắc nghiệm tính cách được xây dựng theo phương pháp luận của
+            <em>Open Extended Jungian Type Scales</em> — vẽ ra chân dung tâm lý của bạn
+            dựa trên lý thuyết tính cách của Carl Jung và mô hình MBTI.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="start-test-btn">
+              <span>Bắt đầu bài test</span>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="hero-meta">
+              <div class="meta-item">
+                <span class="meta-num">60</span>
+                <span class="meta-label">câu hỏi</span>
+              </div>
+              <div class="meta-divider"></div>
+              <div class="meta-item">
+                <span class="meta-num">~12</span>
+                <span class="meta-label">phút</span>
+              </div>
+              <div class="meta-divider"></div>
+              <div class="meta-item">
+                <span class="meta-num">16</span>
+                <span class="meta-label">tính cách</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-figure" aria-hidden="true">
+            <div class="figure-circle circle-1"></div>
+            <div class="figure-circle circle-2"></div>
+            <div class="figure-text">
+              <div class="ft-row">I · E</div>
+              <div class="ft-row">S · N</div>
+              <div class="ft-row">T · F</div>
+              <div class="ft-row">J · P</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== ABOUT SECTION ========== -->
+      <section id="about" class="section section-about">
+        <div class="container">
+          <div class="section-eyebrow">— Về bài test</div>
+          <div class="about-grid">
+            <div class="about-text">
+              <h2 class="section-title">
+                Không phải <em>chiêm tinh</em>.<br />
+                Đây là <em>tâm lý học</em>.
+              </h2>
+              <p>
+                MBTI (Myers-Briggs Type Indicator) là một trong những mô hình tính cách
+                được sử dụng rộng rãi nhất trên thế giới — bởi các doanh nghiệp Fortune 500,
+                các trường đại học, và hàng triệu người tìm kiếm sự thấu hiểu về chính mình.
+              </p>
+              <p>
+                Bài test này dựa trên <strong>bốn lưỡng phân (dichotomies)</strong> được Carl Jung
+                mô tả trong cuốn <em>Psychological Types</em> (1921), và sau đó được Katharine Cook Briggs
+                cùng Isabel Briggs Myers phát triển thành mô hình 16 loại tính cách.
+              </p>
+              <p>
+                Bộ câu hỏi được biên soạn theo phương pháp luận của <strong>OEJTS v1.2</strong> —
+                một thang đo nguồn mở đã qua kiểm định khoa học.
+              </p>
+            </div>
+            <div class="about-card">
+              <div class="dim-row">
+                <div class="dim-letter">E</div>
+                <div class="dim-bar"><span class="dim-fill" style="width: 50%"></span></div>
+                <div class="dim-letter">I</div>
+              </div>
+              <div class="dim-label">Hướng ngoại — Hướng nội</div>
+
+              <div class="dim-row">
+                <div class="dim-letter">S</div>
+                <div class="dim-bar"><span class="dim-fill" style="width: 50%"></span></div>
+                <div class="dim-letter">N</div>
+              </div>
+              <div class="dim-label">Giác quan — Trực giác</div>
+
+              <div class="dim-row">
+                <div class="dim-letter">T</div>
+                <div class="dim-bar"><span class="dim-fill" style="width: 50%"></span></div>
+                <div class="dim-letter">F</div>
+              </div>
+              <div class="dim-label">Lý trí — Cảm xúc</div>
+
+              <div class="dim-row">
+                <div class="dim-letter">J</div>
+                <div class="dim-bar"><span class="dim-fill" style="width: 50%"></span></div>
+                <div class="dim-letter">P</div>
+              </div>
+              <div class="dim-label">Nguyên tắc — Linh hoạt</div>
+
+              <div class="card-footnote">Bốn trục tạo nên 2⁴ = 16 loại tính cách</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== HOW IT WORKS ========== -->
+      <section id="how" class="section section-how">
+        <div class="container">
+          <div class="section-eyebrow">— Cơ chế hoạt động</div>
+          <h2 class="section-title">Ba bước. <em>Một kết quả.</em></h2>
+
+          <div class="how-grid">
+            <article class="how-card">
+              <div class="how-num">01</div>
+              <h3 class="how-title">Trả lời 60 câu hỏi</h3>
+              <p class="how-text">
+                Mỗi câu là một mệnh đề — bạn chọn mức độ đồng ý của mình theo thang Likert 5 mức.
+                Trả lời theo cảm nhận đầu tiên, đừng suy nghĩ quá nhiều.
+              </p>
+            </article>
+
+            <article class="how-card">
+              <div class="how-num">02</div>
+              <h3 class="how-title">Hệ thống tính điểm</h3>
+              <p class="how-text">
+                Câu trả lời của bạn được chấm điểm trên 4 trục: E/I, S/N, T/F, J/P. Mỗi trục tính
+                ra một tỷ lệ phần trăm thể hiện mức độ thiên về một cực.
+              </p>
+            </article>
+
+            <article class="how-card">
+              <div class="how-num">03</div>
+              <h3 class="how-title">Hồ sơ chi tiết</h3>
+              <p class="how-text">
+                Bạn nhận được 1 trong 16 loại tính cách kèm theo phân tích điểm mạnh/yếu,
+                gợi ý ngành nghề và lời khuyên cân bằng cuộc sống cá nhân.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SOURCES ========== -->
+      <section id="sources" class="section section-sources">
+        <div class="container">
+          <div class="section-eyebrow">— Nguồn tham khảo</div>
+          <h2 class="section-title">
+            Mọi câu hỏi đều có <em>nguồn gốc</em>.
+          </h2>
+          <p class="sources-intro">
+            Đây không phải là một bài "quiz vui". Bộ câu hỏi và mô tả tính cách được biên soạn từ
+            các nguồn nghiên cứu công khai, có giá trị học thuật:
+          </p>
+
+          <ol class="sources-list">
+            <li>
+              <strong>Jorgenson, E. (2014).</strong> <em>Open Extended Jungian Type Scales 1.2</em>.
+              Open Psychometrics Project.
+              <a href="https://openpsychometrics.org/tests/OEJTS/" target="_blank" rel="noopener">openpsychometrics.org/tests/OEJTS</a>
+            </li>
+            <li>
+              <strong>Jung, C. G. (1921).</strong> <em>Psychological Types</em>. Princeton University Press
+              (bản dịch tiếng Anh, 1971).
+            </li>
+            <li>
+              <strong>Myers, I. B., & Myers, P. B. (1995).</strong> <em>Gifts Differing: Understanding Personality Type</em>.
+              Davies-Black Publishing.
+            </li>
+            <li>
+              <strong>Keirsey, D. (1998).</strong> <em>Please Understand Me II: Temperament, Character, Intelligence</em>.
+              Prometheus Nemesis Book Company.
+            </li>
+            <li>
+              <strong>Quenk, N. L. (2009).</strong> <em>Essentials of Myers-Briggs Type Indicator Assessment</em>
+              (2nd ed.). John Wiley & Sons.
+            </li>
+          </ol>
+
+          <div class="disclaimer">
+            <strong>Lưu ý:</strong> Bài test này là một công cụ <em>tham khảo</em> giúp bạn hiểu thêm
+            về xu hướng tính cách của mình. Nó không thay thế cho tư vấn tâm lý chuyên nghiệp.
+            "MBTI" là thương hiệu của The Myers-Briggs Company; bài test này là một phiên bản
+            độc lập sử dụng phương pháp luận nguồn mở và không liên quan đến tổ chức đó.
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ========================================= -->
+    <!-- ============= TEST PAGE ================= -->
+    <!-- ========================================= -->
+    <section id="test" class="page page-test">
+      <div class="test-header">
+        <div class="container test-header-inner">
+          <div class="progress-info">
+            <span class="progress-current" id="progress-current">1</span>
+            <span class="progress-divider">/</span>
+            <span class="progress-total" id="progress-total">60</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-bar-fill" id="progress-bar-fill"></div>
+          </div>
+          <button class="btn-icon" id="exit-test-btn" aria-label="Thoát">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M5 5L15 15M5 15L15 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="container test-container">
+        <div class="question-card" id="question-card">
+          <div class="question-eyebrow">Câu hỏi <span id="q-number">1</span></div>
+          <h2 class="question-text" id="question-text">Đang tải...</h2>
+
+          <div class="likert-scale" id="likert-scale">
+            <button class="likert-option" data-value="1">
+              <span class="likert-label">Hoàn toàn<br/>không đồng ý</span>
+              <span class="likert-circle likert-1"></span>
+            </button>
+            <button class="likert-option" data-value="2">
+              <span class="likert-label">Không<br/>đồng ý</span>
+              <span class="likert-circle likert-2"></span>
+            </button>
+            <button class="likert-option" data-value="3">
+              <span class="likert-label">Trung lập</span>
+              <span class="likert-circle likert-3"></span>
+            </button>
+            <button class="likert-option" data-value="4">
+              <span class="likert-label">Đồng ý</span>
+              <span class="likert-circle likert-4"></span>
+            </button>
+            <button class="likert-option" data-value="5">
+              <span class="likert-label">Hoàn toàn<br/>đồng ý</span>
+              <span class="likert-circle likert-5"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="test-nav">
+          <button class="btn btn-ghost" id="prev-btn">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M16 10H4M4 10L9 5M4 10L9 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Câu trước</span>
+          </button>
+          <button class="btn btn-ghost" id="next-btn" disabled>
+            <span>Câu tiếp</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================= -->
+    <!-- ============ RESULT PAGE =============== -->
+    <!-- ========================================= -->
+    <section id="result" class="page page-result">
+      <div class="container">
+        <!-- Result Header -->
+        <div class="result-header">
+          <div class="result-eyebrow">— Hồ sơ tính cách của bạn</div>
+          <div class="result-code-wrap">
+            <h1 class="result-code" id="result-code">XXXX</h1>
+            <div class="result-meta">
+              <div class="result-group" id="result-group">Nhóm</div>
+              <div class="result-rarity" id="result-rarity">— % dân số</div>
+            </div>
+          </div>
+          <h2 class="result-name" id="result-name">Tên loại tính cách</h2>
+          <p class="result-tagline" id="result-tagline">Tagline</p>
+        </div>
+
+        <!-- Scores Section -->
+        <section class="result-section result-scores">
+          <div class="section-eyebrow">— Bốn trục lưỡng phân</div>
+          <h3 class="result-section-title">Phân tích chi tiết</h3>
+          <div class="scores-grid" id="scores-grid">
+            <!-- Filled by JS -->
+          </div>
+        </section>
+
+        <!-- Description -->
+        <section class="result-section result-description">
+          <div class="section-eyebrow">— Chân dung</div>
+          <h3 class="result-section-title">Bạn là ai?</h3>
+          <p class="result-description-text" id="result-description"></p>
+          <div class="cognitive-functions">
+            <span class="cf-label">Trình tự chức năng nhận thức (Cognitive Functions):</span>
+            <span class="cf-value" id="cf-value"></span>
+          </div>
+        </section>
+
+        <!-- Strengths & Weaknesses -->
+        <section class="result-section">
+          <div class="strengths-weaknesses">
+            <div class="sw-column sw-strengths">
+              <div class="section-eyebrow">— Điểm mạnh</div>
+              <h3 class="result-section-title">Sức mạnh của bạn</h3>
+              <ul class="sw-list" id="strengths-list"></ul>
+            </div>
+            <div class="sw-column sw-weaknesses">
+              <div class="section-eyebrow">— Điểm yếu</div>
+              <h3 class="result-section-title">Cần lưu tâm</h3>
+              <ul class="sw-list" id="weaknesses-list"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Careers -->
+        <section class="result-section result-careers">
+          <div class="section-eyebrow">— Định hướng nghề nghiệp</div>
+          <h3 class="result-section-title">
+            Những con đường <em>phù hợp</em> với bạn
+          </h3>
+          <p class="careers-intro">
+            Đây là những lĩnh vực mà tính cách của bạn có xu hướng phát huy tốt nhất.
+            Nhưng đừng coi đây là giới hạn — đam mê và sự nỗ lực mới là yếu tố quyết định.
+          </p>
+          <div class="careers-grid" id="careers-grid"></div>
+        </section>
+
+        <!-- Life Balance -->
+        <section class="result-section result-balance">
+          <div class="section-eyebrow">— Lời khuyên cuộc sống</div>
+          <h3 class="result-section-title">
+            Cân bằng <em>mọi khía cạnh</em>
+          </h3>
+          <p class="balance-intro">
+            Mỗi loại tính cách có những điểm mù riêng. Đây là những gợi ý cụ thể để
+            bạn nuôi dưỡng một cuộc sống cân bằng hơn về công việc, mối quan hệ, sức khỏe và tâm hồn.
+          </p>
+          <div class="balance-list" id="balance-list"></div>
+        </section>
+
+        <!-- Actions -->
+        <section class="result-section result-actions">
+          <button class="btn btn-primary" id="retake-btn">
+            <span>Làm lại bài test</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M15.5 5A7 7 0 1 0 17 10M17 10V5M17 5H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button class="btn btn-ghost" id="share-btn">
+            <span>Chia sẻ kết quả</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M15 7L10 2L5 7M10 2V13M3 13V16C3 16.5523 3.44772 17 4 17H16C16.5523 17 17 16.5523 17 16V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </section>
+
+        <!-- Citation Footer -->
+        <div class="result-citation">
+          <p>
+            Kết quả được phân tích dựa trên phương pháp luận của
+            <strong>Open Extended Jungian Type Scales</strong> (Jorgenson, 2014)
+            và mô hình MBTI (Myers & Briggs, 1995). Đây là công cụ tham khảo,
+            không thay thế tư vấn tâm lý chuyên nghiệp.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-mark">M·B·T·I</div>
+        <p>Bản đồ tính cách dành cho người Việt</p>
+      </div>
+      <div class="footer-meta">
+        <p>
+          Dựa trên phương pháp luận OEJTS nguồn mở · Lý thuyết tính cách Carl Jung · MBTI® Myers-Briggs
+        </p>
+        <p class="footer-copyright">
+          Phi lợi nhuận · Công cụ giáo dục · © 2026
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
